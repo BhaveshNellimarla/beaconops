@@ -101,13 +101,13 @@ Demo records are stored in a temporary MongoDB instance for the duration of the 
 
 ## AI development experience — Code0
 
-I used Code0 in VS Code during development and recorded the three activities below. I approved sharing the project graph and, separately, sending relevant BeaconOps source and review prompts to the Codex provider. The graph was not indexed because Code0 requires a Git remote, which had not yet been added when I checked.
+I used Code0 in VS Code during development and recorded the three activities below. I approved sharing the project graph and, separately, sending relevant BeaconOps source and review prompts to the Codex provider.
 
-1. **Project context:** I opened BeaconOps in Code0 and checked its repository context and graph readiness. Code0 reported that the project needed a remote before it could join the team's graph. I independently checked that the local repository had no remote; graph indexing did not occur.
+1. **Project context:** I opened BeaconOps in Code0 and checked its repository context and graph readiness. Before the GitHub remote was added, Code0 reported that the project could not join the team's graph. After publishing the repository, Code0 showed BeaconOps as open with 20 files indexed; I independently confirmed that status in the extension.
 2. **Toolchain setup:** I registered the installed Codex CLI with Code0 and selected it for the review workflow. I independently confirmed that Code0 detected the CLI and showed it as available.
-3. **Architecture review request:** After approving source transfer, I submitted a read-only prompt to trace the application's request flow and identify validation or error-handling gaps. CodeZero failed to create a thread because its Windows sandbox runtime provisioning service was unavailable. It returned no analysis and made no code changes. I therefore did not use or attribute any implementation suggestions to Code0.
+3. **Architecture review request:** After approving source transfer, I submitted a read-only prompt to trace the application's request flow and identify validation or error-handling gaps. The first attempt could not create a thread because CodeZero's Windows sandbox runtime provisioning service was unavailable. After Code0 indexed the project graph, I retried; Code-Zero stayed in its working state for about three minutes and warned that it could not save the session. I stopped the stalled attempt. Neither attempt returned review findings or changed code, so I did not attribute any implementation suggestions to Code0.
 
-I independently verified the project with the API workflow tests, production build, dependency audit, and browser walkthrough for create, search, edit, resolve, summary refresh, and delete. The requested Code0 review findings could not be obtained in this environment; this is a limitation of the documented tool-assisted review, not a claim that Code0 completed the review.
+I independently verified the project with the API workflow tests, production build, dependency audit, and browser walkthrough for create, search, edit, resolve, summary refresh, and delete. The Code0 graph indexed the project, but its requested AI review did not complete in this environment.
 
 ## Known limitations
 
